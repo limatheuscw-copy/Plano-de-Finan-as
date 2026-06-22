@@ -1,0 +1,179 @@
+{
+  "cards": [
+    {
+      "id": "j542mdd",
+      "nome": "Nubank",
+      "cor": "#7C3AED",
+      "final": "3699",
+      "vencimento": "02",
+      "fechamento": "26"
+    },
+    {
+      "id": "ztpen31",
+      "nome": "Santander",
+      "cor": "#BE123C",
+      "final": "",
+      "vencimento": "16",
+      "fechamento": "12"
+    },
+    {
+      "id": "236akdv",
+      "nome": "Bradescco",
+      "cor": "#B45309",
+      "final": "",
+      "vencimento": "10",
+      "fechamento": "06"
+    }
+  ],
+  "charges": [
+    {
+      "id": "md79p4u",
+      "descricao": "Academia",
+      "valor": 99.9,
+      "cartaoId": "j542mdd",
+      "dia": 26,
+      "mes": 6,
+      "categoria": "Academia & Saúde",
+      "frequencia": "mensal"
+    },
+    {
+      "id": "2zupoew",
+      "descricao": "Netflix",
+      "valor": 29.9,
+      "cartaoId": "j542mdd",
+      "dia": 25,
+      "mes": 6,
+      "categoria": "Streaming",
+      "frequencia": "mensal"
+    },
+    {
+      "id": "wvjn92j",
+      "descricao": "Paramount",
+      "valor": 29.9,
+      "cartaoId": "j542mdd",
+      "dia": 9,
+      "mes": 6,
+      "categoria": "Streaming",
+      "frequencia": "mensal"
+    },
+    {
+      "id": "ontgb1r",
+      "descricao": "Claro Rafaela",
+      "valor": 29.9,
+      "cartaoId": "ztpen31",
+      "dia": 28,
+      "mes": 6,
+      "categoria": "Telefonia & Internet",
+      "frequencia": "mensal"
+    },
+    {
+      "id": "imruzm7",
+      "descricao": "Amazon Prime",
+      "valor": 19.9,
+      "cartaoId": "j542mdd",
+      "dia": 13,
+      "mes": 6,
+      "categoria": "Streaming",
+      "frequencia": "mensal"
+    },
+    {
+      "id": "r73kymd",
+      "descricao": "Spotify",
+      "valor": 31.9,
+      "cartaoId": "j542mdd",
+      "dia": 10,
+      "mes": 6,
+      "categoria": "Assinaturas",
+      "frequencia": "mensal"
+    },
+    {
+      "id": "tw2bzu9",
+      "descricao": "Cabelereiro",
+      "valor": 80,
+      "cartaoId": "j542mdd",
+      "dia": 2,
+      "mes": 6,
+      "categoria": "Outros",
+      "frequencia": "mensal"
+    }
+  ],
+  "fixos": [
+    {
+      "id": "uy3b12l",
+      "descricao": "Aluguel",
+      "valor": 1900,
+      "forma": "Pix",
+      "dia": 1,
+      "mes": 6,
+      "categoria": "Moradia",
+      "frequencia": "mensal"
+    },
+    {
+      "id": "5lovmro",
+      "descricao": "Agua",
+      "valor": 85,
+      "forma": "Débito automático",
+      "dia": 20,
+      "mes": 6,
+      "categoria": "Moradia",
+      "frequencia": "mensal"
+    },
+    {
+      "id": "3azilad",
+      "descricao": "Luz",
+      "valor": 300,
+      "forma": "Débito automático",
+      "dia": 10,
+      "mes": 6,
+      "categoria": "Moradia",
+      "frequencia": "mensal"
+    },
+    {
+      "id": "a9omjmt",
+      "descricao": "Internet",
+      "valor": 200,
+      "forma": "Débito automático",
+      "dia": 10,
+      "mes": 6,
+      "categoria": "Telefonia & Internet",
+      "frequencia": "mensal"
+    },
+    {
+      "id": "lygx4ol",
+      "descricao": "Claude",
+      "valor": 125,
+      "forma": "Débito automático",
+      "dia": 1,
+      "mes": 6,
+      "categoria": "Apps & Software",
+      "frequencia": "mensal"
+    },
+    {
+      "id": "9k1s49v",
+      "descricao": "Convenio",
+      "valor": 130,
+      "forma": "Débito automático",
+      "dia": 10,
+      "mes": 6,
+      "categoria": "Academia & Saúde",
+      "frequencia": "mensal"
+    }
+  ],
+  "caixa": {
+    "saldo": 1164.76,
+    "atualizado": "2026-06-21T23:10:51.115Z"
+  },
+  "receitas": [
+    {
+      "id": "s5cg6lx",
+      "descricao": "Copywriting",
+      "valor": 4000,
+      "dia": 5,
+      "fonte": "Salário",
+      "frequencia": "mensal"
+    }
+  ],
+  "investimentos": [],
+  "comprasCartao": [],
+  "avulsos": []
+}
